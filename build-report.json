@@ -1,9 +1,9 @@
 {
-  "built_at_utc": "2026-12-11T23:43:28+00:00",
+  "built_at_utc": "2026-12-12T22:26:51+00:00",
   "source_count": 68,
   "successful_sources": 65,
   "failed_sources": 3,
-  "unique_domains": 5878651,
+  "unique_domains": 5879873,
   "allowlisted_exact_domains": 0,
   "sources": [
     {
@@ -111,8 +111,8 @@
     {
       "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
       "status": "ok",
-      "domains": 150869,
-      "bytes": 3275531
+      "domains": 149799,
+      "bytes": 3262685
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/adaway.org/list.txt",
@@ -123,26 +123,26 @@
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/adguard-simplified/list.txt",
       "status": "ok",
-      "domains": 202067,
-      "bytes": 4273547
+      "domains": 202460,
+      "bytes": 4281158
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/easylist/list.txt",
       "status": "ok",
-      "domains": 48770,
-      "bytes": 933245
+      "domains": 49133,
+      "bytes": 940384
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/easyprivacy/list.txt",
       "status": "ok",
-      "domains": 43558,
-      "bytes": 951129
+      "domains": 43567,
+      "bytes": 951262
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/kadhosts/list.txt",
       "status": "ok",
-      "domains": 61852,
-      "bytes": 1436789
+      "domains": 61920,
+      "bytes": 1431636
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/someonewhocares.org/list.txt",
@@ -165,8 +165,8 @@
     {
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
       "status": "ok",
-      "domains": 61852,
-      "bytes": 1934147
+      "domains": 61920,
+      "bytes": 1929538
     },
     {
       "url": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts",
