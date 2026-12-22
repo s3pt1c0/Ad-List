@@ -1,9 +1,9 @@
 {
-  "built_at_utc": "2026-12-21T15:43:38+00:00",
+  "built_at_utc": "2026-12-22T14:19:08+00:00",
   "source_count": 68,
   "successful_sources": 65,
   "failed_sources": 3,
-  "unique_domains": 5876499,
+  "unique_domains": 5877815,
   "allowlisted_exact_domains": 0,
   "sources": [
     {
@@ -111,8 +111,8 @@
     {
       "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
       "status": "ok",
-      "domains": 149462,
-      "bytes": 3253104
+      "domains": 149178,
+      "bytes": 3247242
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/adaway.org/list.txt",
@@ -123,26 +123,26 @@
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/adguard-simplified/list.txt",
       "status": "ok",
-      "domains": 207137,
-      "bytes": 4380856
+      "domains": 207522,
+      "bytes": 4388345
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/easylist/list.txt",
       "status": "ok",
-      "domains": 49635,
-      "bytes": 947459
+      "domains": 49995,
+      "bytes": 954535
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/easyprivacy/list.txt",
       "status": "ok",
-      "domains": 43626,
-      "bytes": 952246
+      "domains": 43634,
+      "bytes": 952382
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/kadhosts/list.txt",
       "status": "ok",
-      "domains": 53801,
-      "bytes": 1230815
+      "domains": 54179,
+      "bytes": 1235753
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/someonewhocares.org/list.txt",
@@ -165,8 +165,8 @@
     {
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
       "status": "ok",
-      "domains": 53801,
-      "bytes": 1663765
+      "domains": 54223,
+      "bytes": 1670505
     },
     {
       "url": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts",
@@ -273,8 +273,8 @@
     {
       "url": "https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts",
       "status": "ok",
-      "domains": 18629,
-      "bytes": 530410
+      "domains": 18646,
+      "bytes": 531017
     },
     {
       "url": "https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts",
