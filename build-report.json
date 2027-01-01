@@ -1,16 +1,16 @@
 {
-  "built_at_utc": "2026-12-31T14:43:37+00:00",
+  "built_at_utc": "2027-01-01T15:08:10+00:00",
   "source_count": 68,
   "successful_sources": 65,
   "failed_sources": 3,
-  "unique_domains": 5903286,
+  "unique_domains": 5904222,
   "allowlisted_exact_domains": 0,
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
       "status": "ok",
-      "domains": 85360,
-      "bytes": 2580928
+      "domains": 85916,
+      "bytes": 2597835
     },
     {
       "url": "https://blocklistproject.github.io/Lists/abuse.txt",
@@ -111,8 +111,8 @@
     {
       "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
       "status": "ok",
-      "domains": 147001,
-      "bytes": 3188561
+      "domains": 146674,
+      "bytes": 3179530
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/adaway.org/list.txt",
@@ -123,26 +123,26 @@
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/adguard-simplified/list.txt",
       "status": "ok",
-      "domains": 211917,
-      "bytes": 4475262
+      "domains": 212327,
+      "bytes": 4483148
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/easylist/list.txt",
       "status": "ok",
-      "domains": 53295,
-      "bytes": 1019295
+      "domains": 53678,
+      "bytes": 1026707
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/easyprivacy/list.txt",
       "status": "ok",
-      "domains": 43765,
-      "bytes": 954566
+      "domains": 43782,
+      "bytes": 954834
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/kadhosts/list.txt",
       "status": "ok",
-      "domains": 50319,
-      "bytes": 1124769
+      "domains": 50861,
+      "bytes": 1136777
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/someonewhocares.org/list.txt",
@@ -165,8 +165,8 @@
     {
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
       "status": "ok",
-      "domains": 51377,
-      "bytes": 1561420
+      "domains": 50062,
+      "bytes": 1523938
     },
     {
       "url": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts",
@@ -231,14 +231,14 @@
     {
       "url": "https://v.firebog.net/hosts/AdguardDNS.txt",
       "status": "ok",
-      "domains": 209329,
-      "bytes": 4419418
+      "domains": 212503,
+      "bytes": 4487161
     },
     {
       "url": "https://v.firebog.net/hosts/Admiral.txt",
       "status": "ok",
-      "domains": 1622,
-      "bytes": 28290
+      "domains": 1618,
+      "bytes": 28216
     },
     {
       "url": "https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt",
@@ -255,14 +255,14 @@
     {
       "url": "https://v.firebog.net/hosts/Easylist.txt",
       "status": "ok",
-      "domains": 52305,
-      "bytes": 1000892
+      "domains": 53820,
+      "bytes": 1030358
     },
     {
       "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
       "status": "ok",
       "domains": 3572,
-      "bytes": 95738
+      "bytes": 95740
     },
     {
       "url": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/UncheckyAds/hosts",
@@ -285,8 +285,8 @@
     {
       "url": "https://v.firebog.net/hosts/Easyprivacy.txt",
       "status": "ok",
-      "domains": 43780,
-      "bytes": 955601
+      "domains": 43835,
+      "bytes": 956466
     },
     {
       "url": "https://v.firebog.net/hosts/Prigent-Ads.txt",
