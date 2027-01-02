@@ -1,9 +1,9 @@
 {
-  "built_at_utc": "2027-01-01T15:08:10+00:00",
+  "built_at_utc": "2027-01-02T13:54:39+00:00",
   "source_count": 68,
   "successful_sources": 65,
   "failed_sources": 3,
-  "unique_domains": 5904222,
+  "unique_domains": 5904698,
   "allowlisted_exact_domains": 0,
   "sources": [
     {
@@ -111,8 +111,8 @@
     {
       "url": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
       "status": "ok",
-      "domains": 146674,
-      "bytes": 3179530
+      "domains": 146277,
+      "bytes": 3166473
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/adaway.org/list.txt",
@@ -123,26 +123,26 @@
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/adguard-simplified/list.txt",
       "status": "ok",
-      "domains": 212327,
-      "bytes": 4483148
+      "domains": 212701,
+      "bytes": 4490359
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/easylist/list.txt",
       "status": "ok",
-      "domains": 53678,
-      "bytes": 1026707
+      "domains": 54032,
+      "bytes": 1033624
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/easyprivacy/list.txt",
       "status": "ok",
-      "domains": 43782,
-      "bytes": 954834
+      "domains": 43797,
+      "bytes": 955087
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/kadhosts/list.txt",
       "status": "ok",
-      "domains": 50861,
-      "bytes": 1136777
+      "domains": 49636,
+      "bytes": 1109130
     },
     {
       "url": "https://raw.githubusercontent.com/hectorm/hmirror/master/data/someonewhocares.org/list.txt",
@@ -159,14 +159,14 @@
     {
       "url": "https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-blocklist.txt",
       "status": "ok",
-      "domains": 15209,
-      "bytes": 617251
+      "domains": 15211,
+      "bytes": 617348
     },
     {
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
       "status": "ok",
-      "domains": 50062,
-      "bytes": 1523938
+      "domains": 49211,
+      "bytes": 1497102
     },
     {
       "url": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts",
@@ -189,8 +189,8 @@
     {
       "url": "https://someonewhocares.org/hosts/zero/hosts",
       "status": "ok",
-      "domains": 13117,
-      "bytes": 368539
+      "domains": 13118,
+      "bytes": 368557
     },
     {
       "url": "https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts",
@@ -385,8 +385,8 @@
     {
       "url": "https://raw.githubusercontent.com/Te-k/stalkerware-indicators/master/generated/hosts",
       "status": "ok",
-      "domains": 929,
-      "bytes": 19662
+      "domains": 934,
+      "bytes": 19742
     },
     {
       "url": "https://urlhaus.abuse.ch/downloads/hostfile/",
